@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://humm-band.onrender.com/sitemap.xml
